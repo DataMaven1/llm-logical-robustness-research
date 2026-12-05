@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LLM Logical Robustness Research
 
 ## Project Overview
@@ -42,3 +43,7 @@ The research direction and experimental design are subject to refinement followi
 **Stage:** Research refinement and environment setup.
 
 The project is currently being prepared for preliminary dataset exploration, model inspection and pilot testing. Final experimental decisions will be made after these preliminary investigations.
+=======
+# llm-logical-robustness-research
+Research on evaluating the logical robustness of large language models under controlled prompt perturbations.
+>>>>>>> 9cef78536d3b06e5b56ebfea9b4cf66a6ac6893b
